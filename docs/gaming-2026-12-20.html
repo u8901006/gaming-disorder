@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Gaming Disorder Research &middot; 遊戲障礙研究文獻日報 &middot; 2026年12月20日</title>
+<meta name="description" content="2026年12月20日 遊戲障礙研究文獻日報，由 AI 自動彙整 PubMed 最新論文"/>
+<style>
+  :root { --bg: #f6f1e8; --surface: #fffaf2; --line: #d8c5ab; --text: #2b2118; --muted: #766453; --accent: #8c4f2b; --accent-soft: #ead2bf; --card-bg: color-mix(in srgb, var(--surface) 92%, white); }
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  body { background: radial-gradient(circle at top, #fff6ea 0, var(--bg) 55%, #ead8c6 100%); color: var(--text); font-family: "Noto Sans TC", "PingFang TC", "Helvetica Neue", Arial, sans-serif; min-height: 100vh; overflow-x: hidden; }
+  .container { position: relative; z-index: 1; max-width: 880px; margin: 0 auto; padding: 60px 32px 80px; }
+  header { display: flex; align-items: center; gap: 16px; margin-bottom: 52px; animation: fadeDown 0.6s ease both; }
+  .logo { width: 48px; height: 48px; border-radius: 14px; background: var(--accent); display: flex; align-items: center; justify-content: center; font-size: 22px; flex-shrink: 0; box-shadow: 0 4px 20px rgba(140,79,43,0.25); }
+  .header-text h1 { font-size: 22px; font-weight: 700; color: var(--text); letter-spacing: -0.3px; }
+  .header-meta { display: flex; gap: 8px; margin-top: 6px; flex-wrap: wrap; align-items: center; }
+  .badge { display: inline-block; padding: 3px 10px; border-radius: 20px; font-size: 11px; letter-spacing: 0.3px; }
+  .badge-date { background: var(--accent-soft); border: 1px solid var(--line); color: var(--accent); }
+  .badge-count { background: rgba(140,79,43,0.06); border: 1px solid var(--line); color: var(--muted); }
+  .badge-source { background: transparent; color: var(--muted); font-size: 11px; padding: 0 4px; }
+  .summary-card { background: var(--card-bg); border: 1px solid var(--line); border-radius: 24px; padding: 28px 32px; margin-bottom: 32px; box-shadow: 0 20px 60px rgba(61,36,15,0.06); animation: fadeUp 0.5s ease 0.1s both; }
+  .summary-card h2 { font-size: 10px; font-weight: 700; text-transform: uppercase; letter-spacing: 1.6px; color: var(--accent); margin-bottom: 16px; }
+  .summary-text { font-size: 15px; line-height: 1.8; color: var(--text); }
+  .section { margin-bottom: 36px; animation: fadeUp 0.5s ease both; }
+  .section-title { display: flex; align-items: center; gap: 10px; font-size: 17px; font-weight: 700; color: var(--text); margin-bottom: 16px; padding-bottom: 12px; border-bottom: 1px solid var(--line); }
+  .section-icon { width: 28px; height: 28px; border-radius: 8px; display: flex; align-items: center; justify-content: center; font-size: 14px; flex-shrink: 0; background: var(--accent-soft); }
+  .news-card { background: var(--card-bg); border: 1px solid var(--line); border-radius: 24px; padding: 22px 26px; margin-bottom: 12px; box-shadow: 0 8px 30px rgba(61,36,15,0.04); transition: background 0.2s, border-color 0.2s, transform 0.2s; }
+  .news-card:hover { transform: translateY(-2px); box-shadow: 0 12px 40px rgba(61,36,15,0.08); }
+  .news-card.featured { border-left: 3px solid var(--accent); }
+  .news-card.featured:hover { border-color: var(--accent); }
+  .card-header { display: flex; align-items: center; gap: 8px; margin-bottom: 10px; }
+  .rank-badge { background: var(--accent); color: #fff7f0; font-weight: 700; font-size: 12px; padding: 2px 8px; border-radius: 6px; }
+  .emoji-icon { font-size: 18px; }
+  .card-header-row { display: flex; align-items: center; gap: 8px; margin-bottom: 8px; }
+  .emoji-sm { font-size: 14px; }
+  .news-card h3 { font-size: 15px; font-weight: 600; color: var(--text); margin-bottom: 8px; line-height: 1.5; }
+  .journal-source { font-size: 12px; color: var(--accent); margin-bottom: 8px; opacity: 0.8; }
+  .news-card p { font-size: 13.5px; line-height: 1.75; color: var(--muted); }
+  .card-footer { margin-top: 12px; display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+  .tag { padding: 2px 9px; background: var(--accent-soft); border-radius: 999px; font-size: 11px; color: var(--accent); }
+  .news-card a { font-size: 12px; color: var(--accent); text-decoration: none; opacity: 0.7; margin-left: auto; }
+  .news-card a:hover { opacity: 1; }
+  .utility-high { color: #5a7a3a; font-size: 11px; font-weight: 600; padding: 2px 8px; background: rgba(90,122,58,0.1); border-radius: 4px; }
+  .utility-mid { color: #9f7a2e; font-size: 11px; font-weight: 600; padding: 2px 8px; background: rgba(159,122,46,0.1); border-radius: 4px; }
+  .utility-low { color: var(--muted); font-size: 11px; font-weight: 600; padding: 2px 8px; background: rgba(118,100,83,0.08); border-radius: 4px; }
+  .utility-sm { font-size: 10px; }
+  .keywords-section { margin-bottom: 36px; }
+  .keywords { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 8px; }
+  .keyword { padding: 5px 14px; background: var(--accent-soft); border: 1px solid var(--line); border-radius: 20px; font-size: 12px; color: var(--accent); cursor: default; transition: background 0.2s; }
+  .keyword:hover { background: rgba(140,79,43,0.18); }
+  .topic-section { margin-bottom: 36px; }
+  .topic-row { display: flex; align-items: center; gap: 10px; margin-bottom: 8px; }
+  .topic-name { font-size: 13px; color: var(--muted); width: 100px; flex-shrink: 0; text-align: right; }
+  .topic-bar-bg { flex: 1; height: 8px; background: var(--line); border-radius: 4px; overflow: hidden; }
+  .topic-bar { height: 100%; background: linear-gradient(90deg, var(--accent), #c47a4a); border-radius: 4px; transition: width 0.6s ease; }
+  .topic-count { font-size: 12px; color: var(--accent); width: 24px; }
+  .links-section { margin-top: 48px; display: flex; flex-direction: column; gap: 12px; animation: fadeUp 0.5s ease 0.4s both; }
+  .link-card { display: flex; align-items: center; gap: 14px; padding: 18px 24px; background: var(--card-bg); border: 1px solid var(--line); border-radius: 24px; text-decoration: none; color: var(--text); transition: all 0.2s; box-shadow: 0 8px 30px rgba(61,36,15,0.04); }
+  .link-card:hover { border-color: var(--accent); transform: translateY(-2px); box-shadow: 0 12px 40px rgba(61,36,15,0.08); }
+  .link-icon { font-size: 28px; flex-shrink: 0; }
+  .link-text { flex: 1; }
+  .link-title { font-size: 15px; font-weight: 700; color: var(--text); }
+  .link-desc { font-size: 12px; color: var(--muted); margin-top: 2px; }
+  .link-arrow { font-size: 18px; color: var(--accent); font-weight: 700; }
+  footer { margin-top: 32px; padding-top: 22px; border-top: 1px solid var(--line); font-size: 11.5px; color: var(--muted); display: flex; justify-content: space-between; animation: fadeUp 0.5s ease 0.5s both; }
+  footer a { color: var(--muted); text-decoration: none; }
+  footer a:hover { color: var(--accent); }
+  @keyframes fadeDown { from { opacity: 0; transform: translateY(-16px); } to { opacity: 1; transform: translateY(0); } }
+  @keyframes fadeUp { from { opacity: 0; transform: translateY(16px); } to { opacity: 1; transform: translateY(0); } }
+  @media (max-width: 600px) { .container { padding: 36px 18px 60px; } .summary-card, .news-card { padding: 20px 18px; } footer { flex-direction: column; gap: 6px; text-align: center; } .topic-name { width: 70px; font-size: 11px; } .links-section { gap: 8px; } .link-card { padding: 14px 18px; } }
+</style>
+</head>
+<body>
+<div class="container">
+  <header>
+    <div class="logo">🎮</div>
+    <div class="header-text">
+      <h1>Gaming Disorder Research &middot; 遊戲障礙研究文獻日報</h1>
+      <div class="header-meta">
+        <span class="badge badge-date">📅 2026年12月20日</span>
+        <span class="badge badge-count">📊 15 篇文獻</span>
+        <span class="badge badge-source">Powered by PubMed + NVIDIA AI</span>
+      </div>
+    </div>
+  </header>
+
+  <div class="summary-card">
+    <h2>📋 今日文獻趨勢</h2>
+    <p class="summary-text">本日文獻聚焦於 IGD 的神經機制、跨診斷比較以及新興介入手段。顯著趨勢包括：1) 檢視 R-AC 等行為介入對 IGD 神經可塑性的調控；2) 探討 IGD 與其他成癮行為（如賭藥、大麻）在認知功能與情緒調節上的共病與差異；3) 性別差異在 IGD 神經基礎與臨床表現中的日益重要地位。</p>
+  </div>
+
+  <div class="section"><div class="section-title"><span class="section-icon">⭐</span>今日精選 TOP Picks</div>
+        <div class="news-card featured">
+          <div class="card-header">
+            <span class="rank-badge">#1</span>
+            <span class="emoji-icon">🧠</span>
+            <span class="utility-high">高實用性</span>
+          </div>
+          <h3>檢視檢索厭惡條件作用對網路遊戲障礙神經同步性的調控</h3>
+          <p class="journal-source">Behavioural brain research &middot; Retrieval-aversive conditioning modulates neural synchrony in reward and executive control regions to natural gaming videos in internet gaming disorder.</p>
+          <p>檢視檢索厭惡條件作用（R-AC）在 5 天介入後，對 IGD 青少年的成癮嚴重程度、渴望感及腦功能同步性的影響。結果顯示 IAT 與 DSM-5 評分有顯著改善，特定腦區（左伏隔核、左中前頂葉、左橫紋葉）神經同步性增強，而小腦與前額葉同步性下降，顯示 R-AC 可能透過調節獎賞與執行控制網絡來緩解症狀，雖渴望感變化需進一步確認。</p>
+          <div class="card-footer">
+            <span class="tag">神經影像學</span><span class="tag">治療介入</span><span class="tag">成癮機制</span>
+            <a href="https://pubmed.ncbi.nlm.nih.gov/[object Object]/" target="_blank">閱讀原文 &rarr;</a>
+          </div>
+        </div>
+        <div class="news-card featured">
+          <div class="card-header">
+            <span class="rank-badge">#2</span>
+            <span class="emoji-icon">🧬</span>
+            <span class="utility-mid">中實用性</span>
+          </div>
+          <h3>IGD 與焦慮症之間的功能連結變異與血清素/線粒體通路</h3>
+          <p class="journal-source">Progress in neuro-psychopharmacology &amp; biological psychiatry &middot; Progressive network instability in internet gaming disorder with comorbid anxiety: Functional heterogeneity linked to serotonin and mitochondrial pathways.</p>
+          <p>比較 IGD 單組、IGD+焦慮症組與休閒遊戲使用者的腦功能異質性。發現 IGD+焦慮症組表現出從健康使用者至 IGD 再至 IGD+焦慮症的漸進性腦網絡不穩定性，尤其在額葉、視覺、腦纓體及間腦區域，且與 5-HT1B、CB1 受體分佈及線粒體能量代謝相關。發現焦慮特異性的 IVFC 特徵可將 IGD 與 IGD+焦慮症區分（AUC=0.71），提供了 IGD 伴焦慮神經生物學標誌的新見。</p>
+          <div class="card-footer">
+            <span class="tag">神經影像學</span><span class="tag">共病</span><span class="tag">憂鬱症/焦慮症</span><span class="tag">成癮機制</span>
+            <a href="https://pubmed.ncbi.nlm.nih.gov/[object Object]/" target="_blank">閱讀原文 &rarr;</a>
+          </div>
+        </div>
+        <div class="news-card featured">
+          <div class="card-header">
+            <span class="rank-badge">#3</span>
+            <span class="emoji-icon">🧩</span>
+            <span class="utility-mid">中實用性</span>
+          </div>
+          <h3>IGD 的兩大神經病理學亞型：個體化結構共變網絡分析</h3>
+          <p class="journal-source">Progress in neuro-psychopharmacology &amp; biological psychiatry &middot; Progressive network instability in internet gaming disorder with comorbid anxiety: Functional heterogeneity linked to serotonin and mitochondrial pathways.</p>
+          <p>利用個體化結構共變網絡識別 IGD 青少年的兩大穩健亞型：亞型 1 表現視覺網絡相關邊緣增強；亞型 2 則表現亞核-小腦網絡邊緣增強。這兩個亞型在預測衡量積分測驗 (IAT) 評分及情緒調節相關方面存在差異，提供了 IGD 臨床亞型化的新視角，有助於未來的精準醫療。</p>
+          <div class="card-footer">
+            <span class="tag">神經科學</span><span class="tag">遊戲障礙診斷</span><span class="tag">亞型</span>
+            <a href="https://pubmed.ncbi.nlm.nih.gov/[object Object]/" target="_blank">閱讀原文 &rarr;</a>
+          </div>
+        </div>
+        <div class="news-card featured">
+          <div class="card-header">
+            <span class="rank-badge">#4</span>
+            <span class="emoji-icon">♀️♂️</span>
+            <span class="utility-high">高實用性</span>
+          </div>
+          <h3>性別差異在 IGD 功能連結中的表現：靜息 fMRI 研究</h3>
+          <p class="journal-source">Psychiatry research. Neuroimaging &middot; Sex differences in functional connectivity in individuals with internet gaming disorder: a resting-state fMRI Study.</p>
+          <p>在 373 名參與者中檢視 IGD 男女差異。結果顯示，相較於同性休閒遊戲使用者，IGD 男子多表現功能連結降低，而 IGD 女子多表現功能連結增強，涉及感知處理、感官運動整合、行為調節、自我相關處理與執行控制等網絡。發現 IGD 的腦功能缺陷呈現性別特異性，提示治療方案需考量性別因素。</p>
+          <div class="card-footer">
+            <span class="tag">性別差異</span><span class="tag">功能連結</span><span class="tag">神經影像學</span><span class="tag">臨床實用性</span>
+            <a href="https://pubmed.ncbi.nlm.nih.gov/[object Object]/" target="_blank">閱讀原文 &rarr;</a>
+          </div>
+        </div>
+        <div class="news-card featured">
+          <div class="card-header">
+            <span class="rank-badge">#5</span>
+            <span class="emoji-icon">📊</span>
+            <span class="utility-high">高實用性</span>
+          </div>
+          <h3>建立跨介入預測 IGD 治療結果的腦連接生物標誌</h3>
+          <p class="journal-source">Dialogues in clinical neuroscience &middot; Predicting IGD treatment outcomes across interventions using a whole-brain functional connectome biomarker.</p>
+          <p>利用 90 名 IGD 參與者的腦連接數據，建立治療敏感網絡預測不同介入（正念、方法偏差修正、檢索厭惡條件作用）的治療效果。發現負向網絡（以運動、亞腦、顯著網絡為中心）與正向網絡（以小腦相關連結為主）分別預測症狀減少，綜合模型預測精準度顯著提升，證實小腦相關連結可能是預測介入效果的重要生物標誌。</p>
+          <div class="card-footer">
+            <span class="tag">生物標誌</span><span class="tag">預測模型</span><span class="tag">治療介入</span><span class="tag">腦影像學</span>
+            <a href="https://pubmed.ncbi.nlm.nih.gov/[object Object]/" target="_blank">閱讀原文 &rarr;</a>
+          </div>
+        </div>
+        <div class="news-card featured">
+          <div class="card-header">
+            <span class="rank-badge">#6</span>
+            <span class="emoji-icon">🧠</span>
+            <span class="utility-mid">中實用性</span>
+          </div>
+          <h3>IGD 與酒精使用障礙之 cortical 功能網絡差異：EEG 圖理分析</h3>
+          <p class="journal-source">Comprehensive psychiatry &middot; Distinct cortical functional network alterations in internet gaming disorder and alcohol use disorder: A resting-state EEG graph theory analysis.</p>
+          <p>利用 resting-state EEG 比較 IGD、酒精使用障礙 (AUD) 與健康對照的 cortical 功能網絡拓撆結構。發現 IGD 在 beta 頻段表現顯著更高的聚集係數與強度，主要分佈在視覺與邊緣系統；而 AUD 則表現出較低的前額葉區域結構。結果提示 IGD 與 AUD 具有不同的神經生物學特徵，有助於區分行為成癮與物質成癮的神經基礎。</p>
+          <div class="card-footer">
+            <span class="tag">EEG</span><span class="tag">腦部標誌</span><span class="tag">成癮機制</span><span class="tag">區分診斷</span>
+            <a href="https://pubmed.ncbi.nlm.nih.gov/[object Object]/" target="_blank">閱讀原文 &rarr;</a>
+          </div>
+        </div>
+        <div class="news-card featured">
+          <div class="card-header">
+            <span class="rank-badge">#7</span>
+            <span class="emoji-icon">🔄</span>
+            <span class="utility-mid">中實用性</span>
+          </div>
+          <h3>IGD 的動態大腦網絡變化：檢索厭惡條件作用研究</h3>
+          <p class="journal-source">Addictive behaviors &middot; Dynamic brain network changes induced by retrieval-aversive conditioning in internet gaming disorder: a coactivation pattern study.</p>
+          <p>利用 CAP 分析探討 R-AC 介入後 IGD 參與者動態腦網絡變化。結果顯示 R-AC 組在訓練後表現出涉及預設模式網絡 (DMN) 與執行控制網絡 (ECN) 的 CAP 出現機率與彈性顯著增加，行為上 IAT、DSM-5 評分及渴望感均有顯著降低。證明 R-AC 透過增強 DMN-ECN 共同激活模式來緩解 IGD 症狀。</p>
+          <div class="card-footer">
+            <span class="tag">動態腦網絡</span><span class="tag">治療介入</span><span class="tag">成癮機制</span>
+            <a href="https://pubmed.ncbi.nlm.nih.gov/[object Object]/" target="_blank">閱讀原文 &rarr;</a>
+          </div>
+        </div></div>
+
+  <div class="section"><div class="section-title"><span class="section-icon">📚</span>其他值得關注的文獻</div>
+        <div class="news-card">
+          <div class="card-header-row">
+            <span class="emoji-sm">📈</span>
+            <span class="utility-low utility-sm">低</span>
+          </div>
+          <h3>情緒與認知路徑通往 IGD 症狀？三波長itudinal 研究</h3>
+          <p class="journal-source">Addictive behaviors</p>
+          <p>探討情緒調節彈性與認知功能困難在IGD症狀中的雙向關聯。結果顯示情緒調節彈性與IGD症狀雙向關聯（男性），而認知功能困難僅在第一段預測後續IGD症狀。男女呈現不同模式，提供了性別敏感的預防與風險監測新思路。</p>
+          <div class="card-footer">
+            <span class="tag">情緒調節</span><span class="tag">認知功能</span><span class="tag">性別差異</span><span class="tag"> longitudinal 研究</span>
+            <a href="https://pubmed.ncbi.nlm.nih.gov/[object Object]/" target="_blank">PubMed &rarr;</a>
+          </div>
+        </div>
+        <div class="news-card">
+          <div class="card-header-row">
+            <span class="emoji-sm">🇧🇷</span>
+            <span class="utility-low utility-sm">低</span>
+          </div>
+          <h3>IGD 風險在巴西的流行病學特徵：抑鬱與焦慮症之關聯</h3>
+          <p class="journal-source">Addictive behaviors</p>
+          <p>提供了巴西首個全國代表性的 IGD 風險估計（0.75%）。調節模型顯示中重度抑鬱症狀 (OR=8.82) 與頻繁焦慮症狀 (OR=4.15) 是最強預測因子，較高家庭收入與降低風險相關。結果識別出一個重要的公共衛生議題，但樣本為過去一個月遊玩者而非全人口。</p>
+          <div class="card-footer">
+            <span class="tag">流行病學</span><span class="tag">憂鬱症</span><span class="tag">焦慮症</span><span class="tag">公共衛生政策</span>
+            <a href="https://pubmed.ncbi.nlm.nih.gov/[object Object]/" target="_blank">PubMed &rarr;</a>
+          </div>
+        </div>
+        <div class="news-card">
+          <div class="card-header-row">
+            <span class="emoji-sm">🎯</span>
+            <span class="utility-mid utility-sm">中</span>
+          </div>
+          <h3>認知偏差修正對 IGD 控制與獎賞迴路的調控效果</h3>
+          <p class="journal-source">Addictive behaviors</p>
+          <p>ApBM 介入顯著降低方法偏差、成癮嚴重度與遊戲渴望。腦影像顯示預前葉-顴顳迴路連結減少，而補足運動區-顳極迴路連結增強。基線連結模式與介入後變化呈負向關聯，提示 ApBM 透過調節認知控制與獎賞迴路發揮作用。</p>
+          <div class="card-footer">
+            <span class="tag">認知行為治療</span><span class="tag">獎賞迴路</span><span class="tag">方法偏差修正</span>
+            <a href="https://pubmed.ncbi.nlm.nih.gov/[object Object]/" target="_blank">PubMed &rarr;</a>
+          </div>
+        </div>
+        <div class="news-card">
+          <div class="card-header-row">
+            <span class="emoji-sm">🧘</span>
+            <span class="utility-low utility-sm">低</span>
+          </div>
+          <h3>正念訓練對 IGD 衝動性與腦激活的影響</h3>
+          <p class="journal-source">Behavioural brain research</p>
+          <p>MMT 介顯著降低成癮嚴重度與非計劃衝動，腦部顯示左側扣帶迴腦、小腦等區域激活降低。雖然症狀與腦激活均有改善，但 mediation 分析未證明兩者間存在中介關係，僅顯示同步發生。</p>
+          <div class="card-footer">
+            <span class="tag">正念訓練</span><span class="tag">衝動控制</span><span class="tag">腦激活</span>
+            <a href="https://pubmed.ncbi.nlm.nih.gov/[object Object]/" target="_blank">PubMed &rarr;</a>
+          </div>
+        </div>
+        <div class="news-card">
+          <div class="card-header-row">
+            <span class="emoji-sm">👥</span>
+            <span class="utility-low utility-sm">低</span>
+          </div>
+          <h3>IGD 與網路遊戲之 perceived social norms：交互作用研究</h3>
+          <p class="journal-source">Addictive behaviors</p>
+          <p>探討 perceived social norms (描述性與規範性) 與問題性遊戲的關聯。結果顯示同儕遊戲習慣的誤估與問題性遊戲顯著相關，特別是親密朋友群組。發現 perceived norms 作為問題性遊戲的相關因子，提示個別化常態化回饋可能有助於干預。</p>
+          <div class="card-footer">
+            <span class="tag">社會心理因素</span><span class="tag"> perceived social norms</span><span class="tag">預防方案</span>
+            <a href="https://pubmed.ncbi.nlm.nih.gov/[object Object]/" target="_blank">PubMed &rarr;</a>
+          </div>
+        </div>
+        <div class="news-card">
+          <div class="card-header-row">
+            <span class="emoji-sm">🤖</span>
+            <span class="utility-mid utility-sm">中</span>
+          </div>
+          <h3>青少年 IGD 風險因子的機器學習與網絡分析</h3>
+          <p class="journal-source">Journal of affective disorders</p>
+          <p>利用隨機森林模型識別青少年 IGD 的關鍵風險因子。SHAP 分析顯示性別、抑鬱症狀、失眠、社交焦慮、情感虐待、健康適應問題、焦慮症、學業壓力、懲罰經驗與抑Despondency/困擾為重要預測因子。網絡分析顯示焦慮、學業壓力與健康適應功能為核心節點。提供了 IGD 風險早期識別的理論依據。</p>
+          <div class="card-footer">
+            <span class="tag">機器學習</span><span class="tag">網絡分析</span><span class="tag">青少年心理健康</span><span class="tag">風險因子</span>
+            <a href="https://pubmed.ncbi.nlm.nih.gov/[object Object]/" target="_blank">PubMed &rarr;</a>
+          </div>
+        </div>
+        <div class="news-card">
+          <div class="card-header-row">
+            <span class="emoji-sm">♟️</span>
+            <span class="utility-mid utility-sm">中</span>
+          </div>
+          <h3>IGD 與賭癮/酒癮之決策與暗示聯想比較研究</h3>
+          <p class="journal-source">Comprehensive psychiatry</p>
+          <p>比較 IGD、賭癮與酒癮尋求治療患者的暗示聯想與決策表現。IGD 患者對遊戲線索有較強的正向暗示聯想；賭癮患者在 Iowa Gambling Task 表現較差。結果提示不同成癮類型具獨特的認知模式，有助於區別診斷與量身訂做的治療。</p>
+          <div class="card-footer">
+            <span class="tag">比較研究</span><span class="tag">暗示聯想</span><span class="tag">決策功能</span><span class="tag">區分診斷</span>
+            <a href="https://pubmed.ncbi.nlm.nih.gov/[object Object]/" target="_blank">PubMed &rarr;</a>
+          </div>
+        </div>
+        <div class="news-card">
+          <div class="card-header-row">
+            <span class="emoji-sm">📚</span>
+            <span class="utility-low utility-sm">低</span>
+          </div>
+          <h3>IGD 風險因子的機器學習預測模型</h3>
+          <p class="journal-source">Neuroscience and biobehavioral reviews</p>
+          <p>系統性回顧了兒童癌後認知障礙的非藥物介入。結果顯示結構化的認知訓練可改善智力功能，但文獻焦點在腫瘤生存者而非純 IGD，歸類時需注意區分主題。</p>
+          <div class="card-footer">
+            <span class="tag">系統性回顧</span><span class="tag">認知訓練</span><span class="tag">癌後生存</span>
+            <a href="https://pubmed.ncbi.nlm.nih.gov/[object Object]/" target="_blank">PubMed &rarr;</a>
+          </div>
+        </div></div>
+
+  <div class="topic-section section"><div class="section-title"><span class="section-icon">📊</span>主題分佈</div>
+            <div class="topic-row">
+              <span class="topic-name">遊戲障礙診斷</span>
+              <div class="topic-bar-bg"><div class="topic-bar" style="width:100%"></div></div>
+              <span class="topic-count">5</span>
+            </div>
+            <div class="topic-row">
+              <span class="topic-name">成癮機制</span>
+              <div class="topic-bar-bg"><div class="topic-bar" style="width:80%"></div></div>
+              <span class="topic-count">4</span>
+            </div>
+            <div class="topic-row">
+              <span class="topic-name">神經影像學</span>
+              <div class="topic-bar-bg"><div class="topic-bar" style="width:80%"></div></div>
+              <span class="topic-count">4</span>
+            </div>
+            <div class="topic-row">
+              <span class="topic-name">治療介入</span>
+              <div class="topic-bar-bg"><div class="topic-bar" style="width:60%"></div></div>
+              <span class="topic-count">3</span>
+            </div>
+            <div class="topic-row">
+              <span class="topic-name">憂鬱症/焦慮症</span>
+              <div class="topic-bar-bg"><div class="topic-bar" style="width:60%"></div></div>
+              <span class="topic-count">3</span>
+            </div></div>
+
+  <div class="keywords-section section"><div class="section-title"><span class="section-icon">🏷️</span>關鍵字</div><div class="keywords"><span class="keyword">Internet gaming disorder</span><span class="keyword">Neural mechanisms</span><span class="keyword">Treatment intervention</span><span class="keyword">Comorbidity</span><span class="keyword">Neuroimaging</span></div></div>
+
+  <div class="links-section">
+    <a href="https://www.leepsyclinic.com/" class="link-card" target="_blank">
+      <span class="link-icon">🏥</span>
+      <span class="link-text">
+        <span class="link-title">李政洋身心診所首頁</span>
+        <span class="link-desc">專業身心科醫療服務</span>
+      </span>
+      <span class="link-arrow">&rarr;</span>
+    </a>
+    <a href="https://blog.leepsyclinic.com/" class="link-card" target="_blank">
+      <span class="link-icon">📬</span>
+      <span class="link-text">
+        <span class="link-title">訂閱電子報</span>
+        <span class="link-desc">李政洋身心診所部落格</span>
+      </span>
+      <span class="link-arrow">&rarr;</span>
+    </a>
+    <a href="https://buymeacoffee.com/CYlee" class="link-card" target="_blank">
+      <span class="link-icon">☕</span>
+      <span class="link-text">
+        <span class="link-title">Buy Me a Coffee</span>
+        <span class="link-desc">支持本研究日報持續運作</span>
+      </span>
+      <span class="link-arrow">&rarr;</span>
+    </a>
+  </div>
+
+  <footer>
+    <span>資料來源：PubMed &middot; 分析模型：nvidia/nemotron-3.5-lightning-30b-a3b</span>
+    <span><a href="https://github.com/u8901006/gaming-disorder">GitHub</a></span>
+  </footer>
+</div>
+</body>
+</html>
